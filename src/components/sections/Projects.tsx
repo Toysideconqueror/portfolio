@@ -4,6 +4,7 @@ import { projects } from "@/data/content";
 import GlassCard from "../GlassCard";
 import TechIcon, { hasTechIcon } from "../TechIcon";
 import Section from "../Section";
+import ProjectArt from "../ProjectArt";
 import { useLang } from "@/i18n/LanguageProvider";
 
 export default function Projects() {
@@ -13,8 +14,17 @@ export default function Projects() {
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((p, i) => (
           <GlassCard key={i} as="article" className="flex flex-col overflow-hidden">
-            <div className="flex aspect-video items-center justify-center border-b border-line font-mono text-sm text-muted">
-              {ui.projects.image} {String(i + 1).padStart(2, "0")}
+            {/* text-fg: hình SVG vẽ bằng currentColor nên sẽ lấy đúng màu chữ này (đen/trắng theo theme) */}
+            <div className="relative flex aspect-video items-center justify-center border-b border-line font-mono text-sm text-muted">
+              {p.art ? (
+                <span className="absolute inset-0 flex items-center justify-center text-fg">
+                  <ProjectArt name={p.art} />
+                </span>
+              ) : (
+                <>
+                  {ui.projects.image} {String(i + 1).padStart(2, "0")}
+                </>
+              )}
             </div>
             <div className="flex flex-1 flex-col p-6">
               <h3 className="text-xl font-semibold">{t(p.title)}</h3>
