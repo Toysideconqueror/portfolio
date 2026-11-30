@@ -7,6 +7,7 @@
 // Link để "" (chuỗi rỗng) nghĩa là "chưa có": nút/link tương ứng sẽ tự ẩn.
 
 import type { Text } from "@/i18n/i18n";
+import type { ArtName } from "@/components/ProjectArt";
 
 export const profile = {
   name: "Nguyễn Dương Thiên Ý",
@@ -53,7 +54,8 @@ export const skills: { group: Text; items: Text[] }[] = [
   { group: { vi: "Cơ sở dữ liệu", en: "Databases" }, items: ["SQL Server", "MySQL"] },
 ];
 
-export const projects: { title: Text; description: Text; tags: string[]; demo: string; repo: string }[] = [
+// `art`: hình minh họa trên đầu thẻ, vẽ trong src/components/ProjectArt.tsx. Bỏ trống thì hiện khung chữ "Ảnh dự án".
+export const projects: { title: Text; description: Text; tags: string[]; demo: string; repo: string; art?: ArtName }[] = [
   {
     title: "LegacyVault",
     description: {
@@ -63,6 +65,7 @@ export const projects: { title: Text; description: Text; tags: string[]; demo: s
     tags: ["Spring Boot", "Java", "React", "MySQL", "Docker", "Azure"],
     demo: "https://legacyvault.codes",
     repo: "https://github.com/azerc18/legacy-vault",
+    art: "legacyvault",
   },
   {
     title: { vi: "Độ tin cậy của unit test do LLM sinh", en: "Reliability of LLM-generated unit tests" },
@@ -73,6 +76,7 @@ export const projects: { title: Text; description: Text; tags: string[]; demo: s
     tags: ["Python", "pandas", "JUnit", "pytest", "LLM"],
     demo: "",
     repo: "https://github.com/Toysideconqueror/llm-unit-test-reliability",
+    art: "llm-tests",
   },
   {
     title: { vi: "SLR: truy vết yêu cầu – mã nguồn, LLM so với IR", en: "SLR: requirements-to-code traceability, LLM vs IR" },
@@ -83,6 +87,7 @@ export const projects: { title: Text; description: Text; tags: string[]; demo: s
     tags: ["Research", "PRISMA", "LLM", "Information Retrieval"],
     demo: "",
     repo: "https://github.com/Toysideconqueror/slr-traceability-llm-vs-ir",
+    art: "traceability",
   },
 ];
 
