@@ -51,24 +51,6 @@ export const skills: { group: Text; items: Text[] }[] = [
   { group: "Cloud & DevOps", items: ["Google Cloud", "Microsoft Azure", "Docker", "Git/GitHub", "Cloudflare Pages"] },
   { group: "Web & Frameworks", items: [".NET", "Java Web", "Next.js", "Tailwind CSS", "HTML5", "CSS3"] },
   { group: { vi: "Cơ sở dữ liệu", en: "Databases" }, items: ["SQL Server", "MySQL"] },
-  { group: { vi: "Kiểm thử & Dữ liệu", en: "Testing & Data" }, items: ["JUnit", "JaCoCo", "pytest", "coverage.py", "Postman", "pandas", "SciPy", "Google Colab"] },
-  {
-    group: { vi: "Môn học nền tảng", en: "Core coursework" },
-    items: [
-      "OOP",
-      { vi: "Cấu trúc dữ liệu & giải thuật", en: "Data Structures & Algorithms" },
-      { vi: "Cơ sở dữ liệu", en: "Databases" },
-      { vi: "Kiểm thử phần mềm", en: "Software Testing" },
-      { vi: "Yêu cầu phần mềm", en: "Software Requirements" },
-    ],
-  },
-  {
-    group: { vi: "Ngoại ngữ", en: "Spoken languages" },
-    items: [
-      { vi: "Tiếng Việt (bản ngữ)", en: "Vietnamese (native)" },
-      { vi: "Tiếng Anh (khá, đọc tốt tài liệu kỹ thuật)", en: "English (upper-intermediate, reads technical docs)" },
-    ],
-  },
 ];
 
 export const projects: { title: Text; description: Text; tags: string[]; demo: string; repo: string }[] = [
