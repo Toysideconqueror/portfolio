@@ -40,7 +40,7 @@ export const about: { paragraphs: Text[]; facts: { label: Text; value: string }[
     },
   ],
   facts: [
-    { label: { vi: "GPA (thang 4.0)", en: "GPA (4.0 scale)" }, value: "3.5" },
+    { label: { vi: "GPA (thang 4.0)", en: "GPA (4.0 scale)" }, value: "3.33" },
     { label: { vi: "Học bổng toàn khóa", en: "Full-tuition scholarship" }, value: "100%" },
     { label: { vi: "Google Cloud Skill Badges", en: "Google Cloud Skill Badges" }, value: "17" },
   ],
@@ -132,8 +132,8 @@ export const education: { school: Text; degree: Text; period: Text }[] = [
   {
     school: { vi: "Đại học FPT TP.HCM", en: "FPT University HCMC" },
     degree: {
-      vi: "Cử nhân Kỹ thuật Phần mềm · GPA 3.5/4.0 · Học bổng toàn khóa 100%",
-      en: "B.Sc. in Software Engineering · GPA 3.5/4.0 · 100% full-tuition scholarship for the entire program",
+      vi: "Cử nhân Kỹ thuật Phần mềm · GPA 3.33/4.0 · Học bổng toàn khóa 100%",
+      en: "B.Sc. in Software Engineering · GPA 3.33/4.0 · 100% full-tuition scholarship for the entire program",
     },
     period: { vi: "09/2024 – Hiện tại", en: "09/2024 – Present" },
   },
